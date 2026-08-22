@@ -1,0 +1,39 @@
+{
+  "name": "code-enhancer",
+  "author": "Jeffrey Chen",
+  "url": "https://github.com/TCOTC/code-enhancer",
+  "version": "1.0.0",
+  "minAppVersion": "3.7.0",
+  "backends": [
+    "windows",
+    "linux",
+    "darwin",
+    "ios",
+    "android",
+    "harmony",
+    "docker",
+    "all"
+  ],
+  "frontends": [
+    "desktop",
+    "mobile",
+    "browser-desktop",
+    "browser-mobile",
+    "desktop-window",
+    "all"
+  ],
+  "disabledInPublish": false,
+  "displayName": {
+    "default": "Code Enhancer",
+    "zh-CN": "代码块增强"
+  },
+  "description": {
+    "default": "Smart indent, comment toggle, paired brackets, and indent-aware Backspace in code blocks",
+    "zh-CN": "代码块中回车智能缩进、Ctrl+/ 切换注释、括号成对输入，以及行首 Backspace 按缩进档位删除"
+  },
+  "readme": {
+    "default": "README.md",
+    "zh-CN": "README.zh-CN.md"
+  },
+  "funding": {"custom": ["https://mytemos.com/"]}
+}

@@ -1,0 +1,11 @@
+{
+  "toggleComment": "Toggle comment",
+  "settingAutoIndent": "Smart indent on Enter",
+  "settingAutoIndentDesc": "After Enter, keep the previous line indent and add one extra level when the line opens a block",
+  "settingToggleComment": "Toggle comments with Ctrl+/",
+  "settingToggleCommentDesc": "Only intercepts the shortcut inside code blocks; the block menu still works elsewhere. On macOS this is Cmd+/",
+  "settingSmartBackspace": "Indent-aware Backspace",
+  "settingSmartBackspaceDesc": "In leading whitespace, Backspace jumps to the previous tab stop instead of deleting one space",
+  "settingAutoPair": "Auto-close brackets and quotes",
+  "settingAutoPairDesc": "Insert matching pairs, wrap the selection, skip over an existing closer, and delete empty pairs together"
+}

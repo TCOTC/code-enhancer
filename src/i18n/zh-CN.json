@@ -1,0 +1,11 @@
+{
+  "toggleComment": "切换注释",
+  "settingAutoIndent": "回车时智能缩进",
+  "settingAutoIndentDesc": "按下回车后保持上一行缩进，若上一行打开了代码块则再多缩进一档",
+  "settingToggleComment": "使用 Ctrl+/ 切换注释",
+  "settingToggleCommentDesc": "仅在代码块内拦截该快捷键，块外仍打开块菜单。macOS 上为 Cmd+/",
+  "settingSmartBackspace": "行首智能 Backspace",
+  "settingSmartBackspaceDesc": "光标仍在行首空白时，Backspace 对齐到上一档缩进而不是只删 1 个空格",
+  "settingAutoPair": "括号与引号自动成对",
+  "settingAutoPairDesc": "输入开符号时插入闭合符，选中文本时包裹，遇已有闭合符则跳过，空配对可一次删掉"
+}
